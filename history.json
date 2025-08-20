@@ -1,0 +1,287 @@
+[
+  {
+    "question": "Who was the first Governor-General of independent India?",
+    "options": ["Lord Mountbatten", "Jawaharlal Nehru", "Rajendra Prasad", "C. Rajagopalachari"],
+    "answer": "Lord Mountbatten",
+    "explanation": "Lord Mountbatten was the last British Governor-General of India and the first Governor-General after independence in 1947."
+  },
+  {
+    "question": "In which year did India gain independence from British rule?",
+    "options": ["1945", "1947", "1950", "1952"],
+    "answer": "1947",
+    "explanation": "India became independent on 15th August 1947, ending nearly 200 years of British colonial rule."
+  },
+  {
+    "question": "Who was known as the 'Iron Man of India'?",
+    "options": ["Jawaharlal Nehru", "Subhas Chandra Bose", "Sardar Vallabhbhai Patel", "Mahatma Gandhi"],
+    "answer": "Sardar Vallabhbhai Patel",
+    "explanation": "Sardar Vallabhbhai Patel was called the 'Iron Man of India' for his role in uniting princely states into independent India."
+  },
+  {
+    "question": "Which movement was launched by Mahatma Gandhi in 1930 to protest against the British salt tax?",
+    "options": ["Non-Cooperation Movement", "Quit India Movement", "Salt March", "Civil Disobedience Movement"],
+    "answer": "Salt March",
+    "explanation": "The Salt March was a 240-mile march led by Gandhi to produce salt from seawater, challenging British salt laws."
+  },
+  {
+    "question": "Who wrote the Indian national anthem?",
+    "options": ["Rabindranath Tagore", "Bankim Chandra Chatterjee", "Subhas Chandra Bose", "Mahatma Gandhi"],
+    "answer": "Rabindranath Tagore",
+    "explanation": "Rabindranath Tagore wrote 'Jana Gana Mana', which became the Indian national anthem."
+  },
+  {
+    "question": "When was the Indian Constitution adopted?",
+    "options": ["1947", "1949", "1950", "1952"],
+    "answer": "1950",
+    "explanation": "The Constitution of India was adopted on 26th November 1949 and came into effect on 26th January 1950."
+  },
+  {
+    "question": "Who was the first Prime Minister of independent India?",
+    "options": ["Jawaharlal Nehru", "Sardar Patel", "Rajendra Prasad", "Lal Bahadur Shastri"],
+    "answer": "Jawaharlal Nehru",
+    "explanation": "Jawaharlal Nehru became the first Prime Minister of India after independence."
+  },
+  {
+    "question": "Which empire was ruled by Ashoka the Great?",
+    "options": ["Maurya Empire", "Gupta Empire", "Mughal Empire", "Chola Empire"],
+    "answer": "Maurya Empire",
+    "explanation": "Ashoka ruled the Maurya Empire and is famous for spreading Buddhism and his edicts inscribed on pillars."
+  },
+  {
+    "question": "What was the main aim of the Revolt of 1857?",
+    "options": ["To overthrow British rule", "To support British rule", "To establish Mughal Empire", "To promote trade"],
+    "answer": "To overthrow British rule",
+    "explanation": "The Revolt of 1857 was the first major uprising by Indians against British East India Company rule."
+  },
+  {
+    "question": "Who was the founder of the Indian National Congress?",
+    "options": ["Dadabhai Naoroji", "Bal Gangadhar Tilak", "A.O. Hume", "Lala Lajpat Rai"],
+    "answer": "A.O. Hume",
+    "explanation": "Allan Octavian Hume, a British civil servant, helped found the Indian National Congress in 1885 to create a platform for Indian political dialogue."
+  },
+
+  {
+    "question": "What was the Jallianwala Bagh massacre?",
+    "options": ["A peaceful protest", "A British attack on unarmed Indians", "An election campaign", "A festival"],
+    "answer": "A British attack on unarmed Indians",
+    "explanation": "In 1919, British troops fired on a peaceful crowd at Jallianwala Bagh in Amritsar, killing hundreds."
+  },
+  {
+    "question": "Who was the last Mughal emperor?",
+    "options": ["Bahadur Shah Zafar", "Akbar", "Shah Jahan", "Aurangzeb"],
+    "answer": "Bahadur Shah Zafar",
+    "explanation": "Bahadur Shah Zafar was the last Mughal emperor, who was deposed after the 1857 revolt."
+  },
+  {
+    "question": "What was the main objective of the Quit India Movement?",
+    "options": ["To support British rule", "To demand immediate independence", "To reform the constitution", "To promote trade"],
+    "answer": "To demand immediate independence",
+    "explanation": "Launched in 1942 by Gandhi, the Quit India Movement aimed at ending British rule immediately."
+  },
+  {
+    "question": "Which Indian leader gave the famous 'Tryst with Destiny' speech?",
+    "options": ["Jawaharlal Nehru", "Mahatma Gandhi", "Subhas Chandra Bose", "Bhagat Singh"],
+    "answer": "Jawaharlal Nehru",
+    "explanation": "Nehru gave this speech on the eve of India's independence, inspiring millions."
+  },
+  {
+    "question": "Who was the first woman President of the Indian National Congress?",
+    "options": ["Sarojini Naidu", "Indira Gandhi", "Annie Besant", "Vijaya Lakshmi Pandit"],
+    "answer": "Annie Besant",
+    "explanation": "Annie Besant was the first woman president of INC in 1917."
+  },
+  {
+    "question": "Which Indian emperor built the famous Red Fort in Delhi?",
+    "options": ["Shah Jahan", "Akbar", "Babur", "Aurangzeb"],
+    "answer": "Shah Jahan",
+    "explanation": "Shah Jahan built the Red Fort as his palace in Delhi during the Mughal era."
+  },
+  {
+    "question": "Who was Bal Gangadhar Tilak?",
+    "options": ["Freedom fighter and nationalist leader", "British officer", "Poet", "King"],
+    "answer": "Freedom fighter and nationalist leader",
+    "explanation": "Tilak was one of the first leaders advocating for Indian self-rule."
+  },
+  {
+    "question": "What is the significance of the Dandi March?",
+    "options": ["Protest against salt tax", "Start of WWI", "Festival celebration", "Trade agreement"],
+    "answer": "Protest against salt tax",
+    "explanation": "The Dandi March was a major civil disobedience movement against British salt laws led by Gandhi in 1930."
+  },
+  {
+    "question": "Who was the first President of independent India?",
+    "options": ["Rajendra Prasad", "Sardar Patel", "Jawaharlal Nehru", "Dr. Ambedkar"],
+    "answer": "Rajendra Prasad",
+    "explanation": "Rajendra Prasad was the first President of India, serving from 1950 to 1962."
+  },
+  {
+    "question": "Which was the capital of the Maurya Empire?",
+    "options": ["Pataliputra", "Delhi", "Varanasi", "Taxila"],
+    "answer": "Pataliputra",
+    "explanation": "Pataliputra (modern Patna) was the capital city of the Maurya Empire."
+  },
+  {
+    "question": "What was the main cause of the Revolt of 1857?",
+    "options": ["Discontent among soldiers", "Famine", "Trade issues", "Religious festivals"],
+    "answer": "Discontent among soldiers",
+    "explanation": "The revolt started due to dissatisfaction among Indian soldiers over the use of animal fat in rifle cartridges."
+  },
+
+  {
+    "question": "Who was Bhagat Singh?",
+    "options": ["Freedom fighter and revolutionary", "British officer", "Poet", "King"],
+    "answer": "Freedom fighter and revolutionary",
+    "explanation": "Bhagat Singh was a young revolutionary who fought against British rule and became a symbol of courage."
+  },
+  {
+    "question": "What was the Simon Commission?",
+    "options": ["British committee with no Indian members", "Indian political party", "Freedom movement", "Trade union"],
+    "answer": "British committee with no Indian members",
+    "explanation": "The Simon Commission was a British group sent to study constitutional reform in India but excluded Indians, causing protests."
+  },
+  {
+    "question": "Who was the founder of the Arya Samaj?",
+    "options": ["Swami Dayananda Saraswati", "Swami Vivekananda", "Ramakrishna Paramahamsa", "Mahatma Gandhi"],
+    "answer": "Swami Dayananda Saraswati",
+    "explanation": "Arya Samaj was founded by Swami Dayananda Saraswati to promote Vedic values and social reform."
+  },
+  {
+    "question": "What was the main idea behind the Non-Cooperation Movement?",
+    "options": ["To cooperate with British", "To boycott British goods and institutions", "To promote British education", "To support British army"],
+    "answer": "To boycott British goods and institutions",
+    "explanation": "Launched by Gandhi in 1920, it urged Indians to boycott British goods and institutions to demand self-rule."
+  },
+  {
+    "question": "Who was the first Indian woman to become the President of the United Nations General Assembly?",
+    "options": ["Vijaya Lakshmi Pandit", "Indira Gandhi", "Sarojini Naidu", "Annie Besant"],
+    "answer": "Vijaya Lakshmi Pandit",
+    "explanation": "She was the first woman President of the UN General Assembly in 1953."
+  },
+  {
+    "question": "What is the significance of the Champaran Satyagraha?",
+    "options": ["First successful Satyagraha by Gandhi", "Battle", "Trade agreement", "Religious festival"],
+    "answer": "First successful Satyagraha by Gandhi",
+    "explanation": "It was Gandhi's first Satyagraha in India in 1917 to help farmers against oppressive plantation laws."
+  },
+
+  {
+    "question": "Who was Raja Ram Mohan Roy?",
+    "options": ["Social reformer and founder of Brahmo Samaj", "King", "Freedom fighter", "British official"],
+    "answer": "Social reformer and founder of Brahmo Samaj",
+    "explanation": "He was a key social reformer who worked to abolish practices like Sati and promote education."
+  },
+  {
+    "question": "What was the impact of the Partition of Bengal in 1905?",
+    "options": ["Division caused protests and was reversed", "Economic growth", "Peaceful times", "Trade boost"],
+    "answer": "Division caused protests and was reversed",
+    "explanation": "The British partitioned Bengal causing widespread protests; it was annulled in 1911."
+  },
+  {
+    "question": "Who was Lal Bahadur Shastri?",
+    "options": ["Second Prime Minister of India", "Freedom fighter", "Poet", "Governor"],
+    "answer": "Second Prime Minister of India",
+    "explanation": "Shastri became India's second PM and is known for the slogan 'Jai Jawan Jai Kisan'."
+  },
+  {
+    "question": "Which Indian freedom fighter is known for the slogan 'Inquilab Zindabad'?",
+    "options": ["Bhagat Singh", "Mahatma Gandhi", "Jawaharlal Nehru", "Subhas Chandra Bose"],
+    "answer": "Bhagat Singh",
+    "explanation": "'Inquilab Zindabad' means 'Long live the revolution' and was popularized by Bhagat Singh."
+  },
+  {
+    "question": "What was the main objective of the Swadeshi Movement?",
+    "options": ["To promote Indian-made goods", "To support British goods", "To encourage foreign trade", "To promote industrialization"],
+    "answer": "To promote Indian-made goods",
+    "explanation": "The Swadeshi Movement encouraged Indians to boycott British products and buy Indian goods."
+  },
+  {
+    "question": "Who was the leader of the Indian National Army (INA)?",
+    "options": ["Subhas Chandra Bose", "Mahatma Gandhi", "Jawaharlal Nehru", "Sardar Patel"],
+    "answer": "Subhas Chandra Bose",
+    "explanation": "Bose led the INA to fight the British during World War II."
+  },
+  {
+    "question": "Which city was the capital of the Mughal Empire?",
+    "options": ["Delhi", "Agra", "Jaipur", "Lucknow"],
+    "answer": "Delhi",
+    "explanation": "Delhi served as the capital of the Mughal Empire for much of its history."
+  },
+  {
+    "question": "Who introduced the Ryotwari system in India?",
+    "options": ["Thomas Munro", "Lord Cornwallis", "Warren Hastings", "Robert Clive"],
+    "answer": "Thomas Munro",
+    "explanation": "Munro introduced the Ryotwari system where peasants paid taxes directly to the government."
+  },
+  {
+    "question": "What was the cause of the Indigo Revolt (1859-60)?",
+    "options": ["Opposition to oppressive indigo farming system", "Religious movement", "Trade disagreement", "Political reform"],
+    "answer": "Opposition to oppressive indigo farming system",
+    "explanation": "Farmers protested against exploitation by British indigo planters."
+  },
+  {
+    "question": "Who was the author of 'Anandamath'?",
+    "options": ["Bankim Chandra Chatterjee", "Rabindranath Tagore", "Sarojini Naidu", "Munshi Premchand"],
+    "answer": "Bankim Chandra Chatterjee",
+    "explanation": "'Anandamath' is a novel which inspired the national song 'Vande Mataram'."
+  },
+  {
+    "question": "Which was the first Indian province to be partitioned by the British?",
+    "options": ["Bengal", "Punjab", "Assam", "Madras"],
+    "answer": "Bengal",
+    "explanation": "Bengal was partitioned in 1905 leading to protests and political unrest."
+  },
+  {
+    "question": "Who was the first Indian to win a Nobel Prize?",
+    "options": ["Rabindranath Tagore", "C.V. Raman", "Mother Teresa", "Amartya Sen"],
+    "answer": "Rabindranath Tagore",
+    "explanation": "Tagore won the Nobel Prize in Literature in 1913."
+  },
+  {
+    "question": "What is the significance of the Champaran Satyagraha?",
+    "options": ["First successful Satyagraha by Gandhi", "Battle", "Trade agreement", "Religious festival"],
+    "answer": "First successful Satyagraha by Gandhi",
+    "explanation": "It was Gandhi's first Satyagraha in India in 1917 to help farmers against oppressive plantation laws."
+  },
+  {
+    "question": "Who was the founder of the Brahmo Samaj?",
+    "options": ["Raja Ram Mohan Roy", "Swami Vivekananda", "Dayananda Saraswati", "Mahatma Gandhi"],
+    "answer": "Raja Ram Mohan Roy",
+    "explanation": "He founded Brahmo Samaj to reform Indian society and religion."
+  },
+  {
+    "question": "What was the main aim of the Indigo Revolt?",
+    "options": ["To oppose exploitation of farmers by British planters", "To support British rule", "To promote indigo farming", "To spread Christianity"],
+    "answer": "To oppose exploitation of farmers by British planters",
+    "explanation": "Farmers revolted against forced indigo cultivation and unfair treatment."
+  },
+  {
+    "question": "Who was Bal Gangadhar Tilak often called?",
+    "options": ["Lokmanya", "Mahatma", "Netaji", "Bapu"],
+    "answer": "Lokmanya",
+    "explanation": "Tilak was called Lokmanya meaning 'accepted by the people' for his leadership."
+  },
+  {
+    "question": "When did the Quit India Movement start?",
+    "options": ["1942", "1930", "1920", "1919"],
+    "answer": "1942",
+    "explanation": "The Quit India Movement was launched by Gandhi in August 1942 demanding an end to British rule."
+  },
+  {
+    "question": "Who was the leader of the Salt March in 1930?",
+    "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "Subhas Chandra Bose", "Sardar Patel"],
+    "answer": "Mahatma Gandhi",
+    "explanation": "Gandhi led the Salt March to protest the British salt tax."
+  },
+  {
+    "question": "What was the impact of the Montagu-Chelmsford Reforms?",
+    "options": ["Increased Indian participation in government", "Ended British rule", "Started World War I", "Formed the INC"],
+    "answer": "Increased Indian participation in government",
+    "explanation": "These reforms introduced limited self-government under British supervision."
+  },
+  {
+    "question": "Who was the first Indian to become the Viceroy of India?",
+    "options": ["None", "Rajendra Prasad", "Sardar Patel", "C. Rajagopalachari"],
+    "answer": "None",
+    "explanation": "No Indian has ever been Viceroy of India; it was a British-appointed position."
+  }
+]

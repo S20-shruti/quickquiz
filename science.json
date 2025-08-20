@@ -1,0 +1,488 @@
+[
+  {
+    "question": "What is the chemical symbol for water?",
+    "options": ["H2O", "O2", "CO2", "NaCl"],
+    "answer": "H2O",
+    "explanation": "Water is chemically represented as H2O, meaning it contains two hydrogen atoms and one oxygen atom."
+  },
+  {
+    "question": "What planet is known as the Red Planet?",
+    "options": ["Mars", "Venus", "Jupiter", "Saturn"],
+    "answer": "Mars",
+    "explanation": "Mars is called the Red Planet because of the iron oxide (rust) on its surface, which gives it a reddish appearance."
+  },
+  {
+    "question": "Which gas do plants absorb from the atmosphere for photosynthesis?",
+    "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+    "answer": "Carbon Dioxide",
+    "explanation": "Plants take in carbon dioxide (CO2) from the air and use it along with sunlight to make their food through photosynthesis."
+  },
+  {
+    "question": "What force keeps us on the ground?",
+    "options": ["Magnetism", "Gravity", "Friction", "Electricity"],
+    "answer": "Gravity",
+    "explanation": "Gravity is the force that pulls objects toward the center of the Earth, keeping us grounded."
+  },
+  {
+    "question": "What part of the cell contains genetic material?",
+    "options": ["Cytoplasm", "Nucleus", "Membrane", "Ribosome"],
+    "answer": "Nucleus",
+    "explanation": "The nucleus is the control center of the cell and contains DNA, which holds the genetic information."
+  },
+  {
+    "question": "What gas do humans breathe in to survive?",
+    "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+    "answer": "Oxygen",
+    "explanation": "Humans breathe in oxygen, which is used by the body to produce energy."
+  },
+  {
+    "question": "What is the process by which plants make their food called?",
+    "options": ["Photosynthesis", "Respiration", "Digestion", "Fermentation"],
+    "answer": "Photosynthesis",
+    "explanation": "Photosynthesis is the process where plants convert sunlight, water, and carbon dioxide into food and oxygen."
+  },
+  {
+    "question": "What is the center of an atom called?",
+    "options": ["Electron", "Proton", "Nucleus", "Neutron"],
+    "answer": "Nucleus",
+    "explanation": "The nucleus is the dense central core of an atom containing protons and neutrons."
+  },
+  {
+    "question": "Which planet is closest to the Sun?",
+    "options": ["Mercury", "Venus", "Earth", "Mars"],
+    "answer": "Mercury",
+    "explanation": "Mercury is the closest planet to the Sun in our solar system."
+  },
+  {
+    "question": "What is the main source of energy for the Earth?",
+    "options": ["The Moon", "The Sun", "Volcanoes", "Wind"],
+    "answer": "The Sun",
+    "explanation": "The Sun provides light and heat energy which supports life on Earth."
+  },
+  {
+    "question": "What do you call animals that eat only plants?",
+    "options": ["Carnivores", "Herbivores", "Omnivores", "Insectivores"],
+    "answer": "Herbivores",
+    "explanation": "Herbivores are animals that feed exclusively on plants."
+  },
+  {
+    "question": "What is the boiling point of water at sea level?",
+    "options": ["90°C", "100°C", "110°C", "120°C"],
+    "answer": "100°C",
+    "explanation": "Water boils at 100 degrees Celsius (212 degrees Fahrenheit) at standard atmospheric pressure."
+  },
+  {
+    "question": "What vitamin do we get from sunlight?",
+    "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+    "answer": "Vitamin D",
+    "explanation": "Sunlight helps our skin produce Vitamin D, which is important for bone health."
+  },
+  {
+    "question": "Which organ pumps blood through the body?",
+    "options": ["Lungs", "Liver", "Heart", "Kidneys"],
+    "answer": "Heart",
+    "explanation": "The heart pumps oxygen-rich blood throughout the body."
+  },
+  {
+    "question": "Which gas is most abundant in the Earth's atmosphere?",
+    "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+    "answer": "Nitrogen",
+    "explanation": "Nitrogen makes up about 78% of the Earth's atmosphere."
+  },
+  {
+    "question": "What is the largest organ of the human body?",
+    "options": ["Liver", "Skin", "Brain", "Heart"],
+    "answer": "Skin",
+    "explanation": "The skin is the largest organ and protects the body from external harm."
+  },
+  {
+    "question": "How many planets are there in our solar system?",
+    "options": ["7", "8", "9", "10"],
+    "answer": "8",
+    "explanation": "There are 8 planets in our solar system after Pluto was reclassified as a dwarf planet."
+  },
+  {
+    "question": "What is the unit of electric current?",
+    "options": ["Volt", "Ohm", "Ampere", "Watt"],
+    "answer": "Ampere",
+    "explanation": "Electric current is measured in amperes (amps)."
+  },
+  {
+    "question": "What do bees produce?",
+    "options": ["Milk", "Honey", "Wax", "Silk"],
+    "answer": "Honey",
+    "explanation": "Bees produce honey from nectar collected from flowers."
+  },
+  {
+    "question": "Which gas is used in balloons to make them float?",
+    "options": ["Oxygen", "Helium", "Nitrogen", "Hydrogen"],
+    "answer": "Helium",
+    "explanation": "Helium is lighter than air, so it makes balloons float."
+  },
+  {
+    "question": "What do we call molten rock that comes out of a volcano?",
+    "options": ["Magma", "Lava", "Ash", "Sand"],
+    "answer": "Lava",
+    "explanation": "Lava is molten rock that erupts from a volcano onto the Earth's surface."
+  },
+  {
+    "question": "What type of blood cells help fight infection?",
+    "options": ["Red blood cells", "White blood cells", "Platelets", "Plasma"],
+    "answer": "White blood cells",
+    "explanation": "White blood cells protect the body by fighting infections and foreign invaders."
+  },
+  {
+    "question": "Which part of the brain controls balance and coordination?",
+    "options": ["Cerebrum", "Cerebellum", "Medulla", "Hypothalamus"],
+    "answer": "Cerebellum",
+    "explanation": "The cerebellum is responsible for balance, posture, and coordination."
+  },
+  {
+    "question": "What is the process of converting liquid water into vapor called?",
+    "options": ["Condensation", "Evaporation", "Precipitation", "Sublimation"],
+    "answer": "Evaporation",
+    "explanation": "Evaporation is when liquid water turns into vapor due to heat."
+  },
+  {
+    "question": "Which organ is responsible for filtering waste from the blood?",
+    "options": ["Liver", "Kidneys", "Lungs", "Heart"],
+    "answer": "Kidneys",
+    "explanation": "The kidneys filter waste products and excess substances from the blood to form urine."
+  },
+  {
+    "question": "What is the smallest unit of life?",
+    "options": ["Atom", "Molecule", "Cell", "Organ"],
+    "answer": "Cell",
+    "explanation": "The cell is the basic structural and functional unit of all living organisms."
+  },
+  {
+    "question": "Which planet is known for its rings?",
+    "options": ["Jupiter", "Saturn", "Uranus", "Neptune"],
+    "answer": "Saturn",
+    "explanation": "Saturn is famous for its extensive and bright ring system."
+  },
+  {
+    "question": "What type of energy is stored in food?",
+    "options": ["Kinetic energy", "Thermal energy", "Chemical energy", "Electrical energy"],
+    "answer": "Chemical energy",
+    "explanation": "Food stores chemical energy, which organisms use for growth and activity."
+  },
+  {
+    "question": "What do we call the movement of tectonic plates?",
+    "options": ["Volcanism", "Earthquake", "Plate tectonics", "Erosion"],
+    "answer": "Plate tectonics",
+    "explanation": "Plate tectonics is the movement of large plates forming the Earth's crust."
+  },
+  {
+    "question": "Which vitamin is important for blood clotting?",
+    "options": ["Vitamin A", "Vitamin B", "Vitamin K", "Vitamin C"],
+    "answer": "Vitamin K",
+    "explanation": "Vitamin K helps the blood clot properly to stop bleeding."
+  },
+  {
+    "question": "What is the primary gas found in the bubbles of soda drinks?",
+    "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+    "answer": "Carbon Dioxide",
+    "explanation": "Carbon dioxide gas forms bubbles in fizzy drinks."
+  },
+  {
+    "question": "What type of tissue connects muscles to bones?",
+    "options": ["Ligaments", "Tendons", "Cartilage", "Fascia"],
+    "answer": "Tendons",
+    "explanation": "Tendons connect muscles to bones and help in movement."
+  },
+  {
+    "question": "Which planet is the largest in our solar system?",
+    "options": ["Earth", "Jupiter", "Saturn", "Neptune"],
+    "answer": "Jupiter",
+    "explanation": "Jupiter is the largest planet in our solar system."
+  },
+  {
+    "question": "Which part of the eye controls the amount of light entering it?",
+    "options": ["Cornea", "Iris", "Retina", "Pupil"],
+    "answer": "Iris",
+    "explanation": "The iris controls the size of the pupil and regulates light entering the eye."
+  },
+  {
+    "question": "What is the main gas responsible for global warming?",
+    "options": ["Oxygen", "Carbon Dioxide", "Methane", "Nitrogen"],
+    "answer": "Carbon Dioxide",
+    "explanation": "Carbon dioxide traps heat in the atmosphere, contributing to global warming."
+  },
+  {
+    "question": "What is the name of the process where liquid changes directly into gas without becoming liquid?",
+    "options": ["Condensation", "Sublimation", "Evaporation", "Precipitation"],
+    "answer": "Sublimation",
+    "explanation": "Sublimation is when a solid changes directly into gas without passing through the liquid phase."
+  },
+  {
+    "question": "Which organ in the human body produces insulin?",
+    "options": ["Liver", "Pancreas", "Kidneys", "Heart"],
+    "answer": "Pancreas",
+    "explanation": "The pancreas produces insulin, which regulates blood sugar levels."
+  },
+  {
+    "question": "What is the term for animals that live both on land and in water?",
+    "options": ["Mammals", "Amphibians", "Reptiles", "Birds"],
+    "answer": "Amphibians",
+    "explanation": "Amphibians can live both in water and on land during different life stages."
+  },
+  {
+    "question": "Which particle has a negative charge in an atom?",
+    "options": ["Proton", "Neutron", "Electron", "Nucleus"],
+    "answer": "Electron",
+    "explanation": "Electrons are negatively charged particles orbiting the nucleus."
+  },
+  {
+    "question": "What is the function of red blood cells?",
+    "options": ["Fight infection", "Carry oxygen", "Clot blood", "Produce hormones"],
+    "answer": "Carry oxygen",
+    "explanation": "Red blood cells carry oxygen from the lungs to the rest of the body."
+  },
+  {
+    "question": "What type of rock is formed from cooled lava?",
+    "options": ["Igneous", "Sedimentary", "Metamorphic", "Fossil"],
+    "answer": "Igneous",
+    "explanation": "Igneous rocks form when lava cools and solidifies."
+  },
+  {
+    "question": "Which part of the body helps with balance and posture?",
+    "options": ["Brainstem", "Cerebellum", "Spinal cord", "Hypothalamus"],
+    "answer": "Cerebellum",
+    "explanation": "The cerebellum controls balance and coordination."
+  },
+  {
+    "question": "Which vitamin helps in healing wounds?",
+    "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin E"],
+    "answer": "Vitamin C",
+    "explanation": "Vitamin C is essential for tissue repair and healing."
+  },
+  {
+    "question": "What is the main gas we exhale?",
+    "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+    "answer": "Carbon Dioxide",
+    "explanation": "Humans exhale carbon dioxide as a waste product of respiration."
+  },
+  {
+    "question": "What is the freezing point of water?",
+    "options": ["0°C", "32°C", "100°C", "-10°C"],
+    "answer": "0°C",
+    "explanation": "Water freezes at 0 degrees Celsius under normal atmospheric pressure."
+  },
+  {
+    "question": "Which organ in the human body stores bile?",
+    "options": ["Liver", "Gallbladder", "Stomach", "Pancreas"],
+    "answer": "Gallbladder",
+    "explanation": "The gallbladder stores and concentrates bile produced by the liver."
+  },
+  {
+    "question": "What is the function of the respiratory system?",
+    "options": ["Circulate blood", "Digest food", "Exchange gases", "Filter waste"],
+    "answer": "Exchange gases",
+    "explanation": "The respiratory system helps in exchanging oxygen and carbon dioxide."
+  },
+  {
+    "question": "Which gas do humans need to survive?",
+    "options": ["Nitrogen", "Oxygen", "Carbon Dioxide", "Hydrogen"],
+    "answer": "Oxygen",
+    "explanation": "Humans need oxygen for respiration to produce energy."
+  },
+  {
+    "question": "What is the largest planet in our solar system?",
+    "options": ["Earth", "Saturn", "Jupiter", "Neptune"],
+    "answer": "Jupiter",
+    "explanation": "Jupiter is the biggest planet in our solar system."
+  },
+  {
+    "question": "What kind of energy comes from the sun?",
+    "options": ["Nuclear", "Solar", "Electrical", "Chemical"],
+    "answer": "Solar",
+    "explanation": "The sun provides solar energy in the form of light and heat."
+  },
+  {
+    "question": "What is the term for animals that eat both plants and animals?",
+    "options": ["Herbivores", "Carnivores", "Omnivores", "Detritivores"],
+    "answer": "Omnivores",
+    "explanation": "Omnivores eat both plants and animals."
+  },
+  {
+    "question": "Which part of the plant transports water?",
+    "options": ["Roots", "Leaves", "Stem", "Xylem"],
+    "answer": "Xylem",
+    "explanation": "Xylem carries water from the roots to other parts of the plant."
+  },
+  {
+    "question": "Which gas is essential for respiration?",
+    "options": ["Carbon Dioxide", "Oxygen", "Nitrogen", "Helium"],
+    "answer": "Oxygen",
+    "explanation": "Oxygen is required by cells to produce energy."
+  },
+  {
+    "question": "What is the process of animals shedding skin called?",
+    "options": ["Molting", "Metamorphosis", "Photosynthesis", "Respiration"],
+    "answer": "Molting",
+    "explanation": "Molting is the process of shedding old skin or exoskeleton."
+  },
+  {
+    "question": "Which blood type is known as the universal donor?",
+    "options": ["A", "B", "AB", "O"],
+    "answer": "O",
+    "explanation": "Blood type O negative is called the universal donor."
+  },
+  {
+    "question": "What kind of energy do muscles use to move?",
+    "options": ["Mechanical energy", "Chemical energy", "Thermal energy", "Electrical energy"],
+    "answer": "Chemical energy",
+    "explanation": "Muscles use chemical energy from food to produce movement."
+  },
+  {
+    "question": "Which part of the eye helps us see colors?",
+    "options": ["Rods", "Cones", "Lens", "Retina"],
+    "answer": "Cones",
+    "explanation": "Cones in the retina detect color."
+  },
+  {
+    "question": "What do we call the first ten elements in the periodic table?",
+    "options": ["Alkali metals", "Noble gases", "First period elements", "First ten elements"],
+    "answer": "First ten elements",
+    "explanation": "The first ten elements in the periodic table are hydrogen to neon."
+  },
+  {
+    "question": "Which organ produces bile to aid digestion?",
+    "options": ["Liver", "Gallbladder", "Stomach", "Pancreas"],
+    "answer": "Liver",
+    "explanation": "The liver produces bile to help break down fats."
+  },
+  {
+    "question": "What is the main source of energy for cells?",
+    "options": ["Glucose", "Protein", "Fat", "Water"],
+    "answer": "Glucose",
+    "explanation": "Glucose is the primary energy source for cells."
+  },
+  {
+    "question": "What gas do animals release during respiration?",
+    "options": ["Oxygen","Nitrogen","Carbon Dioxide","Ammonia"],
+    "answer" : "Carbon Dioxide",
+    "explanation": " Animals release carbon dioxide during respiration./n While they inhale oxygen,the process of respiration converts this oxygen into carbon dioxide,/n which is then released back into the atmosphere."
+  },
+  {
+    "question": "Why do we see different colors in a rainbow?",
+    "options": ["Reflection of light", "Refraction and dispersion of light", "Absorption of light", "Diffraction of light"],
+    "answer": "Refraction and dispersion of light",
+    "explanation": "A rainbow appears because sunlight bends (refracts) and splits (disperses) into different colors when it passes through water droplets in the air."
+  },
+  {
+    "question": "What causes day and night on Earth?",
+    "options": ["Earth's orbit around the Sun", "Earth's rotation on its axis", "Moon's movement", "Sun's rotation"],
+    "answer": "Earth's rotation on its axis",
+    "explanation": "Day and night happen because the Earth spins around its own axis once every 24 hours, causing different parts to face the Sun or move away from it."
+  },
+  {
+    "question": "What is the main function of red blood cells?",
+    "options": ["Fight infections", "Carry oxygen", "Help in blood clotting", "Produce hormones"],
+    "answer": "Carry oxygen",
+    "explanation": "Red blood cells carry oxygen from the lungs to every part of the body, helping us breathe and live."
+  },
+  {
+    "question": "Which vitamin is important for healthy eyesight?",
+    "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+    "answer": "Vitamin A",
+    "explanation": "Vitamin A helps maintain good vision, especially in low light conditions."
+  },
+  {
+    "question": "What is the role of the ozone layer?",
+    "options": ["Produce oxygen", "Protect Earth from harmful UV rays", "Cause global warming", "Control weather"],
+    "answer": "Protect Earth from harmful UV rays",
+    "explanation": "The ozone layer acts like a shield around the Earth and blocks harmful ultraviolet (UV) rays from the Sun."
+  },
+  {
+    "question": "What is an ecosystem?",
+    "options": ["A place where animals live", "Community of living and non-living things interacting", "A group of plants", "A type of forest"],
+    "answer": "Community of living and non-living things interacting",
+    "explanation": "An ecosystem includes all the living organisms like plants and animals, and the non-living parts like air, water, and soil that interact together."
+  },
+  {
+    "question": "Which organ in the human body controls balance and coordination?",
+    "options": ["Cerebrum", "Cerebellum", "Medulla", "Hypothalamus"],
+    "answer": "Cerebellum",
+    "explanation": "The cerebellum is a part of the brain responsible for controlling balance and coordinating movements."
+  },
+  {
+    "question": "Why do we need to drink water daily?",
+    "options": ["To cool the body", "To provide energy", "To keep body hydrated and help in bodily functions", "To sleep better"],
+    "answer": "To keep body hydrated and help in bodily functions",
+    "explanation": "Water keeps our body hydrated, helps in digestion, temperature regulation, and removing waste."
+  },
+  {
+    "question": "What is photosynthesis?",
+    "options": ["Making food by plants using sunlight", "Breathing by plants", "Absorbing water by roots", "Growing of plants"],
+    "answer": "Making food by plants using sunlight",
+    "explanation": "Photosynthesis is how plants make their own food by using sunlight, water, and carbon dioxide."
+  },
+  {
+    "question": "What is the source of energy for the water cycle?",
+    "options": ["The Moon", "The Sun", "Wind", "Earth's core"],
+    "answer": "The Sun",
+    "explanation": "The Sun's heat causes water to evaporate, forming clouds and continuing the water cycle."
+  },
+  {
+    "question": "What is the boiling point of water at sea level?",
+    "options": ["90°C", "100°C", "110°C", "120°C"],
+    "answer": "100°C",
+    "explanation": "Water boils at 100°C (212°F) when we are at sea level. This happens because the air pressure there is normal, which allows water to change into steam at this temperature."
+  },
+  {
+    "question": "Which gas do plants release during photosynthesis?",
+    "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"],
+    "answer": "Oxygen",
+    "explanation": "During photosynthesis, plants take in carbon dioxide and use sunlight to make food. While doing this, they release oxygen into the air, which we need to breathe."
+  },
+  {
+    "question": "What is the chemical formula for table salt?",
+    "options": ["NaCl", "KCl", "CaCO3", "H2O"],
+    "answer": "NaCl",
+    "explanation": "Table salt is made of two elements: sodium (Na) and chlorine (Cl). Together, they form sodium chloride (NaCl), which we use to season our food."
+  },
+  {
+    "question": "What part of the plant absorbs water from the soil?",
+    "options": ["Stem", "Leaves", "Roots", "Flowers"],
+    "answer": "Roots",
+    "explanation": "The roots of a plant grow underground and soak up water and nutrients from the soil to help the plant grow and stay healthy."
+  },
+  {
+    "question": "What is the primary source of energy for Earth?",
+    "options": ["The Moon", "The Sun", "Volcanoes", "Wind"],
+    "answer": "The Sun",
+    "explanation": "The Sun gives energy to the Earth in the form of light and heat. This energy helps plants grow and keeps the planet warm."
+  },
+  {
+    "question": "Which blood type is known as the universal donor?",
+    "options": ["A", "B", "AB", "O"],
+    "answer": "O",
+    "explanation": "People with blood type O can give blood to anyone because their blood does not have certain markers that can cause problems. That’s why O is called the universal donor."
+  },
+  {
+    "question": "What kind of energy is stored in food?",
+    "options": ["Kinetic energy", "Potential energy", "Chemical energy", "Thermal energy"],
+    "answer": "Chemical energy",
+    "explanation": "Food contains chemical energy, which our bodies change into energy we use to move, think, and do everything."
+  },
+  {
+    "question": "What does a thermometer measure?",
+    "options": ["Pressure", "Temperature", "Humidity", "Speed"],
+    "answer": "Temperature",
+    "explanation": "A thermometer tells us how hot or cold something is by measuring its temperature."
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "answer": "Mars",
+    "explanation": "Mars looks red because its surface has a lot of iron oxide, which is like rust. That’s why we call it the Red Planet."
+  },
+  {
+    "question": "What is the unit of electrical current?",
+    "options": ["Volt", "Ampere", "Ohm", "Watt"],
+    "answer": "Ampere",
+    "explanation": "Ampere (or amp) measures the flow of electric current in a circuit, like how much electricity is moving."
+  }
+]
